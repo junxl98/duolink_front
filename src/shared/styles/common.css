@@ -1,0 +1,80 @@
+/* 여러 페이지에서 공유하는 기본 UI 클래스 */
+
+.container {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* buttons */
+.btn {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btn--primary {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.btn--primary:hover {
+  filter: brightness(1.08);
+}
+
+.btn--ghost {
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn--ghost:hover,
+.btn--ghost.is-active {
+  border-color: var(--border-strong);
+}
+
+.link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 12px;
+  color: var(--text-sub);
+}
+
+.link-btn:hover {
+  color: var(--text);
+}
+
+/* select */
+.select {
+  appearance: none;
+  background: var(--surface-2)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%239aa6b8' stroke-width='1.5'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E")
+    no-repeat right 12px center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px 32px 12px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.select:focus {
+  outline: none;
+  border-color: var(--border-strong);
+}
+
+.select--bare {
+  background-color: transparent;
+  border-color: transparent;
+  padding: 9px 28px 9px 10px;
+  color: var(--text-sub);
+}

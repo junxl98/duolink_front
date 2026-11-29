@@ -1,0 +1,108 @@
+.post-table {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.post-table__head,
+.post-row {
+  display: grid;
+  grid-template-columns: 2.6fr 0.9fr 1.2fr 1.3fr 1.85fr 0.4fr 0.6fr;
+  align-items: center;
+  column-gap: 12px;
+  padding: 0 16px;
+}
+
+.post-table__head {
+  height: 40px;
+  font-size: 11px;
+  color: var(--text-sub);
+}
+
+.post-row {
+  min-height: 64px;
+  padding-block: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.post-row:hover {
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.post-row .col-title {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.post-row .col-title strong {
+  font-size: 13px;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.post-row small {
+  font-size: 11px;
+  color: var(--text-sub);
+}
+
+.post-row .col-tier {
+  color: var(--blue);
+}
+
+.post-row .col-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.col-status.is-open {
+  color: var(--green);
+}
+
+.col-status.is-closed {
+  color: var(--text-dim);
+}
+
+/* 마감된 행 */
+.post-row.is-closed {
+  background: transparent;
+}
+
+.post-row.is-closed .col-title strong,
+.post-row.is-closed .col-leader,
+.post-row.is-closed .col-mode {
+  color: var(--text-sub);
+  font-weight: 400;
+}
+
+.post-row.is-closed .col-tier {
+  color: rgba(90, 169, 255, 0.7);
+}
+
+@media (max-width: 960px) {
+  .post-table__head {
+    display: none;
+  }
+
+  .post-row {
+    grid-template-columns: 1fr auto;
+    row-gap: 8px;
+  }
+
+  .post-row .col-title {
+    grid-column: 1 / -1;
+  }
+
+  .post-row .col-mic {
+    display: none;
+  }
+}

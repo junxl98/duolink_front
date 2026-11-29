@@ -1,0 +1,102 @@
+.post-list {
+  padding-top: 48px;
+  padding-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* hero */
+.post-list__hero h1 {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.post-list__hero p {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--text-sub);
+}
+
+/* game tabs */
+.post-list__game-bar,
+.post-list__toolbar,
+.post-list__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.game-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.game-tab {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 5px 9px;
+  font-size: 11px;
+  color: var(--text-sub);
+}
+
+.game-tab.is-active {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.post-list__count {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* toolbar */
+.post-list__toolbar h2 {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.post-list__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.post-list__actions .btn {
+  padding: 9px 16px;
+}
+
+/* empty */
+.post-list__empty {
+  padding: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-sub);
+}
+
+/* footer */
+.post-list__footer {
+  font-size: 11px;
+  color: var(--text-sub);
+}
+
+.legend {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 560px) {
+  .post-list__hero h1 {
+    font-size: 24px;
+  }
+
+  .post-list__game-bar,
+  .post-list__toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
